@@ -1,0 +1,14 @@
+{
+  "name": "ecom-app",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n server,client -c red,blue \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "predev": "kill-port 6060 5173 5174 5175 5176 5177 5178 || true",
+    "ports:kill": "kill-port 6060 5173 5174 5175 5176 5177 5178 || true"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "kill-port": "^2.0.1"
+  }
+}
